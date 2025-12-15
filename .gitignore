@@ -1,0 +1,18 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Netlify
+.netlify/
+
+# WordPress guides (optional - uncomment if you don't want to commit them)
+# SETUP_GUIDE.md
+# HOSTING_COMPARISON.md
+# CHECKLIST.md
+# TROUBLESHOOTING.md
